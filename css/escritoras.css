@@ -1,0 +1,161 @@
+.titulo-micrositio {
+    font-family: 'Formula', sans-serif;
+    color: #6D2E74;
+    font-size: 26px;
+    text-align: center;
+    letter-spacing: 1.5px;
+    line-height: 1.2;
+    padding: 40px 20px 20px 20px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.separador-bloque {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 30px 20px 20px 20px;
+}
+
+.separador-bloque::before,
+.separador-bloque::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1.5px solid #6D2E74;
+}
+
+.separador-bloque span {
+    font-size: 18px; 
+    color: #6D2E74;
+    padding: 0 15px;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+
+.bloque-autora {
+    padding: 0 15px; 
+    margin-bottom: 40px;
+}
+
+.autoras {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.columna-foto {
+    width: 40%; 
+    flex-shrink: 0;
+}
+
+.columna-foto img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    
+}
+
+.columna-info {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.biografia {
+    font-size: 12px;
+    line-height: 1.4;
+    color: #1A1A1A;
+    letter-spacing: 0.5px;
+    text-align: left;
+    margin-bottom: 5px;
+}
+
+.evento {
+    background-color: #6D2E74;
+    color: white;
+    width: 100%;
+    height: auto;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    box-sizing: border-box;
+}
+
+.evento p {
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    line-height: 1.3;
+    margin: 0;
+}
+
+/*  RESPONSIVE ESCRITORIO (768px) */
+@media (min-width: 768px) {
+    .titulo-micrositio {
+        font-size: 46px;
+        padding: 50px 20px 40px 20px;
+        line-height: 1.2;
+    }
+
+    .separador {
+        margin: 40px 60px;
+    }
+
+    .separador span {
+        font-size: 26px;
+    }
+
+    .bloque-autora {
+        padding: 0 60px;
+        margin-bottom: 60px;
+    }
+
+    .autoras {
+        gap: 40px;
+    }
+
+    .columna-foto {
+        width: 100%; 
+        max-width: 300px;
+    }
+
+    .biografia-info {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .biografia {
+        font-size: 18px;
+        line-height: 1.6;
+        margin-bottom: 0;
+    }
+
+    .evento {
+        padding: 25px;
+    }
+    
+    .evento p {
+        font-size: 15px;
+    }
+    .contenido-micrositio {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: stretch;
+    
+    }
+    .titulo-micrositio {
+        width: 100%;
+    }
+
+    .bloque-autora{
+        width: 30%;
+        align-items: stretch;
+    }
+
+    .autoras{
+        flex-direction: column;
+    }
+}
