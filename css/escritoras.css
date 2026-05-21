@@ -1,4 +1,5 @@
-.titulo-micrositio {
+
+   .titulo-micrositio {
     font-family: 'Formula', sans-serif;
     color: #6D2E74;
     font-size: 26px;
@@ -35,6 +36,8 @@
 .bloque-autora {
     padding: 0 15px; 
     margin-bottom: 40px;
+    position: relative;
+    z-index: 1;
 }
 
 .autoras {
@@ -54,7 +57,6 @@
     height: auto;
     display: block;
     object-fit: cover;
-    
 }
 
 .columna-info {
@@ -92,8 +94,38 @@
     margin: 0;
 }
 
-/*  RESPONSIVE ESCRITORIO (768px) */
+
+/* RESPONSIVE ESCRITORIO (A partir de 768px)*/
 @media (min-width: 768px) {
+    
+    .menu-tonggle {
+        display: none;
+    }
+
+    .menu {
+        display: flex !important;
+        flex-direction: row !important;
+        position: static !important;
+        padding: 0 !important;
+        background-color: transparent !important;
+        box-shadow: none !important;
+        gap: 25px !important;
+        flex-wrap: nowrap !important;
+        justify-content: flex-end !important;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+        transform: none !important;
+        flex: 1;
+    }
+    
+    .menu a {
+        font-size: 14px !important;
+        flex: initial !important;
+        text-align: center !important;
+        border-bottom: none !important;
+        padding-bottom: 0 !important;
+    }
+
     .titulo-micrositio {
         font-size: 46px;
         padding: 50px 20px 40px 20px;
@@ -140,22 +172,27 @@
     .evento p {
         font-size: 15px;
     }
+    
     .contenido-micrositio {
         display: flex;
         flex-wrap: wrap;
         align-items: stretch;
-    
+        justify-content: center;
+        gap: 20px;
+        max-width: 1200px;
+        margin: 0 auto;
     }
+    
     .titulo-micrositio {
         width: 100%;
     }
 
-    .bloque-autora{
+    .bloque-autora {
         width: 30%;
         align-items: stretch;
     }
 
-    .autoras{
+    .autoras {
         flex-direction: column;
     }
 }

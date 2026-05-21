@@ -4,11 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Escritoras Festival</title>
-    <link rel="stylesheet" 
-    href="css/style.css">
-
-    <link rel="stylesheet" 
-    href="css/escritoras.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/escritoras.css">
 </head>
 <body>
 
@@ -19,13 +16,20 @@
                 <img src="img/branding/logo (1).png" 
                 alt="Logo 1692" 
                 class="logo-imagen">
+                
+                <button class="menu-tonggle" aria-label="Abrir menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
                 <nav class="menu">
                     <a href="index.html">Inicio</a>
                     <a href="escritoras.html">Escritoras</a>
                     <a href="#">Programación</a>
                     <a href="#">Libros</a>
                     <a href="#">Talleres</a>
-                    <a href="#">Entradas</a>
+                    <a href="entradas.html">Entradas</a>
                     <a href="#">Contacto</a>
                 </nav>
             </div>
@@ -119,5 +123,14 @@
 
     </div>
 
+    <script>
+        const menuToggle = document.querySelector('.menu-tonggle');
+        const menu = document.querySelector('.menu');
+    
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('activo');
+            menu.classList.toggle('activo');
+        });
+    </script>
 </body>
 </html>

@@ -1,0 +1,386 @@
+
+   .contenido-entradas {
+    padding: 30px 15px;
+    background-color: #F7EFE5;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    box-sizing: border-box;
+}
+
+.intro-entradas {
+    text-align: center;
+    position: relative;
+}
+
+.titulo-experiencia {
+    font-family: 'Formula', sans-serif;
+    color: #6D2E74;
+    font-size: 26px;
+    font-weight: 800;
+    margin: 0 0 10px 0;
+    letter-spacing: 1px;
+}
+
+.subtitulo-experiencia {
+    font-size: 13px;
+    color: #1A1A1A;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.ilustracion-superior {
+    margin: 20px auto 0 auto;
+    width: 65%;
+    max-width: 200px;
+}
+
+.ilustracion-superior img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.banner-convocatoria {
+    background-color: #C3B0C9; 
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    position: relative;
+}
+
+.banner-texto-izq h2 {
+    font-family: 'Formula', sans-serif;
+    color: #6D2E74;
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.banner-imagen-centro {
+    width: 70%;
+    max-width: 140px;
+}
+
+.banner-imagen-centro img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.banner-texto-der {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.banner-texto-der .destacado {
+    font-size: 13px;
+    color: #1A1A1A;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.banner-texto-der .bajada {
+    font-size: 11px;
+    color: #4A4A4A;
+    font-style: italic;
+    margin: 0;
+}
+
+.sello-descuento {
+    width: 80px;
+    margin-top: 5px;
+}
+
+.sello-descuento img {
+    width: 100%;
+    height: auto;
+}
+
+.contenedor-tarifas {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.iniciacion-precio,
+.aquelarre-precio,
+.ritual-precio {
+    background-color: transparent;
+    border: 1.5px solid #1A1A1A;
+    padding: 30px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.aquelarre-precio {
+    border: 3px solid #1A1A1A;
+}
+
+.nombre-inciacion,
+.nombre-aquelarre,
+.nombre-ritual {
+    font-family: 'Formula', sans-serif;
+    color: #6D2E74;
+    font-size: 24px;
+    font-weight: 800;
+    margin: 0 0 5px 0;
+    letter-spacing: 1px;
+}
+
+.descripcion-iniciacion,
+.descripcion-aquelarre,
+.descripcion-ritual {
+    font-size: 11px;
+    color: #7A7A7A;
+    margin: 0 0 25px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.lista-beneficios {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 25px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+    width: 100%;
+    max-width: 210px;
+}
+
+.lista-beneficios li {
+    font-size: 13px;
+    color: #1A1A1A;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.lista-beneficios .check {
+    color: #6D2E74;
+    font-weight: bold;
+}
+
+.precio {
+    font-family: 'Formula', sans-serif;
+    font-size: 24px;
+    color: #1A1A1A;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.boton-reserva-entrada,
+.boton-reserva-ritual {
+    background-color: #B368C4;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    width: 100%;
+    max-width: 220px;
+    transition: background-color 0.3s ease;
+}
+
+.boton-reserva-entrada:hover,
+.boton-reserva-ritual:hover {
+    background-color: #6D2E74;
+}
+
+.seccion-aliados {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.titulo-aliados {
+    font-family: 'Formula', sans-serif;
+    color: #6D2E74;
+    font-size: 18px;
+    font-weight: 800;
+    margin: 0 0 8px 0;
+    line-height: 1.3;
+}
+
+.subtitulo-aliados {
+    font-size: 13px;
+    color: #4A4A4A;
+    margin: 0 0 30px 0;
+}
+
+.logos-patrocinadores {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 20px;
+    justify-items: center;
+    align-items: center;
+}
+
+.logos-patrocinadores img {
+    max-width: 110px;
+    height: auto;
+    display: block;
+}
+
+
+/* RESPONSIVE ESCRITORIO (A partir de 768px)*/
+@media (min-width: 768px) {
+    
+    .menu-tonggle {
+        display: none; 
+    }
+
+    .menu {
+        display: flex !important;
+        flex-direction: row !important;
+        position: static !important;
+        padding: 0 !important;
+        background-color: transparent !important;
+        box-shadow: none !important;
+        gap: 25px !important;
+        flex-wrap: nowrap !important;
+        justify-content: flex-end !important;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+        transform: none !important;
+        flex: 1;
+    }
+    
+    .menu a {
+        font-size: 14px !important;
+        flex: initial !important;
+        text-align: center !important;
+        border-bottom: none !important;
+        padding-bottom: 0 !important;
+    }
+
+    .contenido-entradas {
+        padding: 50px 60px;
+        max-width: 1200px;
+        margin: 0 auto;
+        gap: 55px;
+    }
+
+    .intro-entradas {
+        text-align: left;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 160px;
+    }
+
+    .titulo-experiencia {
+        font-size: 46px;
+    }
+
+    .subtitulo-experiencia {
+        font-size: 16px;
+    }
+
+    .ilustracion-superior {
+        position: absolute;
+        right: 0;
+        top: -30px;
+        width: 25%;
+        max-width: 290px;
+        margin: 0;
+    }
+
+    .banner-convocatoria {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+        padding: 30px 40px;
+        gap: 30px;
+    }
+
+    .banner-texto-izq {
+        width: 22%;
+        flex-shrink: 0;
+    }
+
+    .banner-texto-izq h2 {
+        font-size: 26px;
+    }
+
+    .banner-imagen-centro {
+        width: 100%;
+        max-width: 110px;
+    }
+
+    .banner-texto-der {
+        width: 42%;
+    }
+
+    .banner-texto-der .destacado {
+        font-size: 14px;
+    }
+
+    .sello-descuento {
+        right: -50px;
+        top: 50%;
+        width: 15%;
+        margin: 0;
+    }
+
+    .contenedor-tarifas {
+        flex-direction: row;
+        justify-content: center;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .iniciacion-precio,
+    .aquelarre-precio,
+    .ritual-precio {
+        width: 32%;
+        justify-content: space-between;
+        padding: 40px 20px;
+    }
+
+    .lista-beneficios.tres-columnas {
+        max-width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px 10px;
+        margin-bottom: 15px;
+    }
+
+    .lista-beneficios.tres-columnas li:nth-child(5) {
+        font-family: 'Formula', sans-serif;
+        font-size: 24px;
+        font-weight: 700;
+        grid-column: span 2;
+        justify-content: center;
+        margin: 15px 0 5px 0;
+    }
+
+    .lista-beneficios.tres-columnas li:nth-child(5) .check {
+        display: none;
+    }
+
+    .titulo-aliados {
+        font-size: 34px;
+    }
+
+    .logos-patrocinadores {
+        grid-template-columns: repeat(6, 1fr);
+        gap: 30px;
+        margin-top: 15px;
+    }
+
+    .logos-patrocinadores img {
+        max-width: 130px;
+    }
+}
